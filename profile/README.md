@@ -9,7 +9,7 @@ First, [sign up](https://t.co/signup) to start exploring and building on the X A
 Next...
 
 * Read the [X Developer documentation](https://developer.twitter.com/en/docs/twitter-api/getting-started/about-twitter-api)
-* Instantly [try a live request](https://t.co/tryapi)
+* Try a request in the [local X API Playground](https://docs.x.com/tools/playground)
 * Explore our [code samples](https://github.com/twitterdev/Twitter-API-v2-sample-code)
 * Try, fork, remix and share examples on [Replit](https://replit.com/@Twitter) and [Glitch](https://glitch.com/@twitter)
 * Discover [libraries and tools created by the community](https://developer.twitter.com/en/docs/twitter-api/tools-and-libraries/v2)
